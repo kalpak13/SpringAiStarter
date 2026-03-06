@@ -1,0 +1,24 @@
+chatclient api is a helper class that makes it super easy to talk to AI models like gpt4
+it provides a abstraction which internally handles http request, handling tokens etc
+
+
+chatmodel api  represetns specific chat model\
+defines core contracts for that moel
+
+each vendor has its own implementation
+
+
+openai : OpenAiChatModel
+ollam : OllamaChatModel
+
+
+chat client uses chatmodel internally that why we pass chatmodel object in builder
+
+controller -> chatClient -> chatModel -> LLM(large language model)
+
+
+
+User  ->  Prompt -> tokens -> vector -> Neural network -> predicted next token -> output
+
+
+embeddings turns text , images or videos into vectors
